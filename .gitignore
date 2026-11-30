@@ -1,16 +1,28 @@
-# OS files
-Thumbs.db
-Desktop.ini
-.DS_Store
+# Raw and processed datasets (never commit ImageNet images)
+dataset/raw/*
+!dataset/raw/.gitkeep
+dataset/processed/*
+!dataset/processed/.gitkeep
 
-# Temporary / editor files
-*.tmp
-*.bak
-*.swp
-.vscode/
-.idea/
+# Ignore large numpy arrays everywhere EXCEPT dataset/splits/
+*.npz
+*.npy
+!dataset/split/*.npy
 
-# Build & environments
+# Model checkpoints (store on Google Drive)
+checkpoints/*
+!checkpoints/.gitkeep
+*.pt
+*.pth
+*.ckpt
+
+# Python & Jupyter cache
 __pycache__/
 *.py[cod]
-*.log
+*$py.class
+.pytest_cache/
+.ipynb_checkpoints/
+.vscode/
+.DS_Store
+.venv/
+.venv/

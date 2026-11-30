@@ -1,0 +1,42 @@
+team_id: "T02"
+seed: 42
+image_size: 64
+resize_method: "center_crop_bicubic"   # Options: "center_crop_bicubic" or "direct_bicubic"
+max_train_per_class: 1300
+val_ratio: 0.10
+label_efficiency_ratio: 0.10
+
+paths:
+  raw_train_dir: "dataset/raw/train"
+  raw_val_dir: "dataset/raw/val"
+  val_ground_truth: null               # Path to ILSVRC2012 validation ground-truth file if raw_val_dir is flat
+  processed_npz: "dataset/processed/imagenet10_64x64.npz"
+  splits_dir: "dataset/split"
+  table_1_1_csv: "results/table_1_1_dataset.csv"
+  sample_figure: "figures/dataset_samples.png"
+
+# Assigned 10 ImageNet-1k classes for Team T02 (exact label order 0..9)
+classes:
+  - wnid: "n01664065"
+    name: "loggerhead"
+  - wnid: "n01748264"
+    name: "Indian_cobra"
+  - wnid: "n02056570"
+    name: "king_penguin"
+  - wnid: "n02108915"
+    name: "French_bulldog"
+  - wnid: "n02109047"
+    name: "Great_Dane"
+  - wnid: "n03125729"
+    name: "cradle"
+  - wnid: "n03710193"
+    name: "mailbox"
+  - wnid: "n03804744"
+    name: "nail"
+  - wnid: "n03954731"
+    name: "plane"
+  - wnid: "n09421951"
+    name: "sandbar"
+
+# Record filenames of any offensive/inappropriate images removed for reproducibility
+excluded_files: []

@@ -1,0 +1,90 @@
+{
+    "classes": [
+        {
+            "label": 0,
+            "wnid": "n01664065",
+            "name": "loggerhead"
+        },
+        {
+            "label": 1,
+            "wnid": "n01748264",
+            "name": "Indian cobra"
+        },
+        {
+            "label": 2,
+            "wnid": "n02056570",
+            "name": "king penguin"
+        },
+        {
+            "label": 3,
+            "wnid": "n02108915",
+            "name": "French bulldog"
+        },
+        {
+            "label": 4,
+            "wnid": "n02109047",
+            "name": "Great Dane"
+        },
+        {
+            "label": 5,
+            "wnid": "n03125729",
+            "name": "cradle"
+        },
+        {
+            "label": 6,
+            "wnid": "n03710193",
+            "name": "mailbox"
+        },
+        {
+            "label": 7,
+            "wnid": "n03804744",
+            "name": "nail"
+        },
+        {
+            "label": 8,
+            "wnid": "n03954731",
+            "name": "plane"
+        },
+        {
+            "label": 9,
+            "wnid": "n09421951",
+            "name": "sandbar"
+        }
+    ],
+    "wnid_to_idx": {
+        "n01664065": 0,
+        "n01748264": 1,
+        "n02056570": 2,
+        "n02108915": 3,
+        "n02109047": 4,
+        "n03125729": 5,
+        "n03710193": 6,
+        "n03804744": 7,
+        "n03954731": 8,
+        "n09421951": 9
+    },
+    "wnid_to_name": {
+        "n01664065": "loggerhead",
+        "n01748264": "Indian cobra",
+        "n02056570": "king penguin",
+        "n02108915": "French bulldog",
+        "n02109047": "Great Dane",
+        "n03125729": "cradle",
+        "n03710193": "mailbox",
+        "n03804744": "nail",
+        "n03954731": "plane",
+        "n09421951": "sandbar"
+    },
+    "idx_to_name": {
+        "0": "loggerhead",
+        "1": "Indian cobra",
+        "2": "king penguin",
+        "3": "French bulldog",
+        "4": "Great Dane",
+        "5": "cradle",
+        "6": "mailbox",
+        "7": "nail",
+        "8": "plane",
+        "9": "sandbar"
+    }
+}
