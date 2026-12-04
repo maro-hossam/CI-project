@@ -26,3 +26,13 @@ __pycache__/
 .DS_Store
 .venv/
 .venv/
+
+dataset/my_imagenet_10/
+
+my_imagenet_10_full.zip
+
+checkpoints/
+
+*.pyc
+
+.env
