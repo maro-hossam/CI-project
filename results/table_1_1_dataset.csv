@@ -1,0 +1,11 @@
+label,wnid,class_name,train_images,val_images,train_10pct_images,test_images,converted_count,converted_details,rejected_count,rejected_details
+0,n01664065,loggerhead,1170,130,117,50,5,"{""L->RGB"": 5}",0,None
+1,n01748264,Indian_cobra,1170,130,117,50,5,"{""L->RGB"": 5}",0,None
+2,n02056570,king_penguin,1170,130,117,50,1,"{""L->RGB"": 1}",0,None
+3,n02108915,French_bulldog,1170,130,117,50,32,"{""L->RGB"": 32}",0,None
+4,n02109047,Great_Dane,1170,130,117,50,33,"{""L->RGB"": 33}",0,None
+5,n03125729,cradle,1170,130,117,50,23,"{""L->RGB"": 23}",0,None
+6,n03710193,mailbox,1170,130,117,50,26,"{""L->RGB"": 26}",0,None
+7,n03804744,nail,1170,130,117,50,90,"{""L->RGB"": 90}",0,None
+8,n03954731,plane,1170,130,117,50,23,"{""L->RGB"": 23}",0,None
+9,n09421951,sandbar,1170,130,117,50,1,"{""L->RGB"": 1}",0,None
